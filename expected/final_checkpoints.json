@@ -1,0 +1,187 @@
+{
+  "F1_raw_files": {
+    "Cleveland": {
+      "file": "processed.cleveland.data",
+      "rows": 303,
+      "sha256": "a74b7efa387bc9d108d7d0115d831fe9b414b29ae7124f331b622b4efa0427c8"
+    },
+    "Hungary": {
+      "file": "processed.hungarian.data",
+      "rows": 294,
+      "sha256": "d1ad108f785768cd3d7e82dc522e6f5a61eea93cccfb3a46ee8076f73fc3d796"
+    },
+    "Switzerland": {
+      "file": "processed.switzerland.data",
+      "rows": 123,
+      "sha256": "834a405ccf5b66ab4056bb77794adc8df0b7125186454c0a1d002d33c6c3b314"
+    },
+    "VA Long Beach": {
+      "file": "processed.va.data",
+      "rows": 200,
+      "sha256": "e7c93d8d0d2acdadfa4c5e8de768e2191e7f618b952e29623f1f0d5949ff6b8f"
+    }
+  },
+  "F2_zeros_set_to_missing": {
+    "chol": {
+      "Switzerland": 123,
+      "VA Long Beach": 49
+    },
+    "trestbps": {
+      "VA Long Beach": 1
+    }
+  },
+  "F3_prevalence_pct": {
+    "Cleveland": 45.9,
+    "Hungary": 36.1,
+    "Switzerland": 93.5,
+    "VA Long Beach": 74.5,
+    "Pooled": 55.3
+  },
+  "F4_data_audit": {
+    "rows": 920,
+    "target_missing": 0,
+    "disease": 509,
+    "no_disease": 411,
+    "duplicate_rows": 4,
+    "duplicate_rows_in_test": 0,
+    "train_test_overlap": 0,
+    "index_unique": true
+  },
+  "F4_test_by_site": {
+    "Cleveland": {
+      "size": 61,
+      "sum": 28
+    },
+    "Hungary": {
+      "size": 58,
+      "sum": 21
+    },
+    "Switzerland": {
+      "size": 25,
+      "sum": 23
+    },
+    "VA Long Beach": {
+      "size": 40,
+      "sum": 30
+    }
+  },
+  "F5_completion": {
+    "rank": 1,
+    "converged": true,
+    "iterations": 20,
+    "missing_values_train": 1547,
+    "missing_values_test": 385,
+    "fallback_rows_test": 0,
+    "rank_table_mean": {
+      "1": 0.8807,
+      "2": 0.9094,
+      "3": 1.001,
+      "4": 1.0268,
+      "5": 1.0359,
+      "6": 1.0362,
+      "8": 1.1069,
+      "10": 1.0717
+    }
+  },
+  "F6_experiments": {
+    "A": {
+      "cv_auc_mean": 0.8746,
+      "auc": 0.8693,
+      "accuracy": 0.7826,
+      "sensitivity": 0.8235,
+      "specificity": 0.7317,
+      "f1": 0.8077,
+      "site_auc": {
+        "Hungary": 0.8314,
+        "Switzerland": 0.7826,
+        "Cleveland": 0.9545,
+        "VA Long Beach": 0.7333
+      }
+    },
+    "B": {
+      "cv_auc_mean": 0.8798,
+      "auc": 0.8832,
+      "accuracy": 0.8207,
+      "sensitivity": 0.8529,
+      "specificity": 0.7805,
+      "f1": 0.8406,
+      "site_auc": {
+        "Hungary": 0.8366,
+        "Switzerland": 0.6739,
+        "Cleveland": 0.9686,
+        "VA Long Beach": 0.7167
+      }
+    },
+    "B-RF": {
+      "cv_auc_mean": 0.881,
+      "auc": 0.8748,
+      "accuracy": 0.8152,
+      "sensitivity": 0.8627,
+      "specificity": 0.7561,
+      "f1": 0.8381,
+      "site_auc": {
+        "Hungary": 0.825,
+        "Switzerland": 0.8478,
+        "Cleveland": 0.9502,
+        "VA Long Beach": 0.7233
+      }
+    },
+    "C": {
+      "cv_auc_mean": 0.8798,
+      "auc": 0.9151,
+      "accuracy": 0.8533,
+      "sensitivity": 0.8824,
+      "specificity": 0.8171,
+      "f1": 0.8696,
+      "site_auc": {
+        "Hungary": 0.879,
+        "Switzerland": 0.8043,
+        "Cleveland": 0.9589,
+        "VA Long Beach": 0.8667
+      }
+    },
+    "D": {
+      "cv_auc_mean": 0.8762,
+      "auc": 0.9072,
+      "accuracy": 0.8478,
+      "sensitivity": 0.8824,
+      "specificity": 0.8049,
+      "f1": 0.8654,
+      "site_auc": {
+        "Hungary": 0.8932,
+        "Switzerland": 0.8043,
+        "Cleveland": 0.9448,
+        "VA Long Beach": 0.8133
+      }
+    }
+  },
+  "F7_comparisons": {
+    "B - A": {
+      "difference": 0.0139,
+      "ci_low": -0.0034,
+      "ci_high": 0.0315
+    },
+    "C - A": {
+      "difference": 0.0458,
+      "ci_low": 0.02,
+      "ci_high": 0.0744
+    },
+    "C - B": {
+      "difference": 0.0319,
+      "ci_low": 0.0103,
+      "ci_high": 0.0563
+    },
+    "D - B-RF": {
+      "difference": 0.0324,
+      "ci_low": 0.0079,
+      "ci_high": 0.0594
+    }
+  },
+  "environment": {
+    "python": "3.13.18",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2"
+  }
+}

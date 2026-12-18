@@ -1,0 +1,11 @@
+variable,n_missing,disease_pct_if_observed,disease_pct_if_missing
+trestbps,60,54.5,66.7
+chol,202,48.2,80.7
+thalach,55,54.8,63.6
+oldpeak,62,54.5,66.1
+fbs,90,52.2,84.4
+exang,55,54.8,63.6
+restecg,2,55.2,100.0
+slope,309,64.3,37.5
+ca,611,46.6,59.7
+thal,486,56.9,53.9

@@ -1,0 +1,14 @@
+variable,measured,imputed
+age,920,0
+trestbps,860,60
+chol,718,202
+thalach,865,55
+oldpeak,858,62
+sex,920,0
+fbs,830,90
+exang,865,55
+cp,920,0
+restecg,918,2
+slope,611,309
+ca,309,611
+thal,434,486
