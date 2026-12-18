@@ -68,7 +68,7 @@ python run_all.py          # about 2 minutes
 pytest -q tests/           # 16 integrity tests
 ```
 
-The last line of `run_all.py` should be `ALL CHECKPOINTS MATCH` (tolerance 0.005). The walkthrough notebook is `notebooks/final_pipeline.ipynb`. If the raw files are missing, `python run_all.py --force-download` fetches them from the UCI archive and checks their hashes.
+The last line of `run_all.py` should be `ALL CHECKPOINTS MATCH` (tolerance 0.005). On macOS (Apple Silicon, same conda environment) the run reports three differences, all for the conventional random forest (B-RF): accuracy 0.826, sensitivity 0.882 and F1 0.849 instead of 0.815, 0.863 and 0.838. Two test patients with disease have B-RF probabilities of 0.4996 and 0.4998 in the reference run, and small floating-point differences move them across the 0.5 threshold. AUC values agree to within 0.001 and all logistic regression results are identical; the reference checkpoints come from the Linux run used in the report. The walkthrough notebook is `notebooks/final_pipeline.ipynb`. If the raw files are missing, `python run_all.py --force-download` fetches them from the UCI archive and checks their hashes.
 
 ## 5. Outputs
 
